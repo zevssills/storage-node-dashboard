@@ -683,6 +683,16 @@
                                           "filecoin_usd":  0.389431,
                                           "arweave_usd":  1.88
                                       }
+                      },
+                      {
+                          "date":  "2026-12-10",
+                          "note":  "Automatischer Lauf.",
+                          "metrics":  {
+                                          "storj_usd":  0.010443,
+                                          "siacoin_usd":  0.000512,
+                                          "filecoin_usd":  0.403127,
+                                          "arweave_usd":  1.98
+                                      }
                       }
                   ]
 }
